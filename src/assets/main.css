@@ -1,0 +1,11 @@
+/* Esto le dice a PostCSS/Tailwind que inyecte 
+todos los estilos base, componentes y utilidades aquí.
+*/
+@import "tailwindcss";
+
+
+/* Puedes añadir tus propios estilos globales debajo si es necesario */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f7f7;
+}
